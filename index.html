@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Rise From Nothing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>💰 Rise From Nothing</h1>
+
+    <div class="stats">
+        <p>Money: $<span id="money">0</span></p>
+        <p>XP: <span id="xp">0</span> | Level: <span id="level">1</span></p>
+        <p>Career: <span id="career">Unemployed</span></p>
+    </div>
+
+    <div class="card">
+        <h2>🧠 Work Job</h2>
+        <p id="jobText">Type the word:</p>
+        <h3 id="word">---</h3>
+        <input id="answer" placeholder="type here">
+        <button id="submit">Complete Job</button>
+    </div>
+
+    <div class="card">
+        <h2>🏢 Businesses</h2>
+        <button id="buyLemonade">Buy Lemonade Stand ($100)</button>
+        <p>Owned: <span id="stands">0</span></p>
+    </div>
+
+    <div class="card">
+        <h2>👨‍💼 Employees</h2>
+        <button id="hireWorker">Hire Worker ($250)</button>
+        <p>Workers: <span id="workers">0</span></p>
+    </div>
+
+    <div class="card">
+        <h2>📈 Stocks</h2>
+        <p>Market Price: $<span id="stockPrice">50</span></p>
+        <button id="buyStock">Buy Stock ($50)</button>
+        <p>Stocks Owned: <span id="stocks">0</span></p>
+    </div>
+
+    <div class="card">
+        <h2>🎲 Events</h2>
+        <p id="eventText">No event yet</p>
+    </div>
+
+    <div class="card">
+        <h2>🏆 Achievements</h2>
+        <ul id="achievements"></ul>
+    </div>
+
+</div>
+
+<div id="popup"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
